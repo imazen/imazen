@@ -137,7 +137,7 @@ DEFLATE, Zopfli, Zstandard and xxHash. Start with zenflate.
 - [zenflate](https://raw.githubusercontent.com/imazen/zenflate/main/README.md): Pure Rust DEFLATE/zlib/gzip compression and decompression. crates.io 0.4.1; license AGPL-3.0-only OR LicenseRef-Imazen-Commercial; docs https://docs.rs/zenflate; source https://github.com/imazen/zenflate
 - [zenzop](https://raw.githubusercontent.com/imazen/zenzop/main/README.md): A faster fork of the Zopfli DEFLATE compressor with optional ECT-derived optimizations. crates.io 0.4.2; license Apache-2.0; docs https://docs.rs/zenzop; source https://github.com/imazen/zenzop
 - [zenzstd](https://raw.githubusercontent.com/imazen/zenzstd/main/README.md): Pure Rust Zstandard (zstd) compression and decompression — forbid(unsafe_code), no_std+alloc. unreleased (source on GitHub); license MIT; source https://github.com/imazen/zenzstd
-- [zenhash](https://raw.githubusercontent.com/imazen/zenhash/main/README.md): XxHash (XXH3, XXH32, XXH64) in safe Rust with runtime SIMD dispatch. unreleased (source on GitHub); license MIT OR Apache-2.0; source https://github.com/imazen/zenhash
+- [zenhash](https://raw.githubusercontent.com/imazen/zenhash/main/README.md): Safe Rust hashing: XXH3, MurmurHash3, rapidhash v3, FNV and a pinned nonportable FxHasher. unreleased (source on GitHub); license MIT OR Apache-2.0; source https://github.com/imazen/zenhash
 
 ## Quality metrics
 
@@ -218,4 +218,4 @@ Safe SIMD, cooperative cancellation, error tracing and benchmarking. Start with 
 - [suspension](https://raw.githubusercontent.com/imazen/suspension/master/README.md): Enables cross-format merging through token suspension. source on GitHub; license MIT; source https://github.com/imazen/suspension (Earlier work)
 - [load_image](https://raw.githubusercontent.com/lilith/load_image/rgb-prelude-export/README.md): Load PNG or JPEG with color profile support. unreleased (source on GitHub); license BSD-3-Clause; source https://github.com/lilith/load_image (Earlier work)
 
-Generated 2026-10-28 (inventory) and 2026-11-10 (registries) by https://github.com/imazen/imazen.
+Generated 2026-11-11 (inventory) and 2026-11-16 (registries) by https://github.com/imazen/imazen.
