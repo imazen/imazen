@@ -57,7 +57,7 @@ As far as we know, these were the first of their kind:
 
 Codec and processing crates are mostly dual-licensed, `AGPL-3.0-only OR LicenseRef-Imazen-Commercial`: use them under the AGPL, or buy a commercial license at [imazen.io/pricing](https://www.imazen.io/pricing). Open-source projects, and companies with fewer than 5 employees and under $1M revenue, can get a key for $1. Shared APIs, pixel types, SIMD and utility crates are permissive, and some ports keep their upstream's license. Questions: sales@imazen.io.
 
-Published crates by license, from crates.io on 2026-11-16:
+Published crates by license, from crates.io on 2026-11-23:
 
 | License | Crates |
 |:--|:--|
@@ -102,7 +102,7 @@ Version numbers are the latest on crates.io; "unreleased" crates have source but
 | **Compression**<br><sub>DEFLATE, Zopfli, Zstandard and xxHash. Start with **zenflate**.</sub> | [zenflate](https://github.com/imazen/zenflate) <sub>0.4.1</sub> · [zenzop](https://github.com/imazen/zenzop) <sub>0.4.2</sub> · [zenzstd](https://github.com/imazen/zenzstd) <sub>unreleased</sub> · [zenhash](https://github.com/imazen/zenhash) <sub>unreleased</sub> |
 | **Quality metrics**<br><sub>Perceptual quality metrics, used to tune the codecs. Start with **zensim**.</sub> | [zensim](https://github.com/imazen/zensim) <sub>0.2.7</sub> · [fast-ssim2](https://github.com/imazen/fast-ssim2) <sub>0.9.1</sub> · [butteraugli](https://github.com/imazen/butteraugli) <sub>0.9.3</sub> · [zenmetrics](https://github.com/imazen/zenmetrics) · [resamplescope-rs](https://github.com/imazen/resamplescope-rs) <sub>0.1.0</sub> · [squintly](https://github.com/imazen/squintly) <sub>unreleased</sub> · [evif](https://github.com/imazen/evif) <sub>unreleased</sub> · [butteraugli-cli](https://github.com/imazen/butteraugli) <sub>0.9.3</sub> · [zensim-regress](https://github.com/imazen/zensim) <sub>0.3.1</sub> · [codec-eval](https://github.com/imazen/codec-eval) <sub>0.3.3</sub> |
 | **Codec pickers**<br><sub>Choose the codec and quality for each image. Start with **zenpredict**.</sub> | [zenanalyze](https://github.com/imazen/zenanalyze) <sub>0.1.0</sub> · [zenpredict](https://github.com/imazen/zenanalyze) <sub>0.2.0</sub> · [zenpicker](https://github.com/imazen/zenanalyze) <sub>unreleased</sub> · [zenanalyze-api](https://github.com/imazen/zenanalyze) <sub>0.1.0</sub> |
-| **SIMD & Rust foundations**<br><sub>Safe SIMD, cooperative cancellation, error tracing and benchmarking. Start with **archmage**.</sub> | [archmage](https://github.com/imazen/archmage) <sub>0.9.31</sub> · [magetypes](https://github.com/imazen/archmage) <sub>0.9.31</sub> · [multiversed](https://github.com/imazen/multiversed) <sub>0.3.1</sub> · [winarm-cpufeatures](https://github.com/imazen/winarm-cpufeatures) <sub>0.1.2</sub> · [enough](https://github.com/imazen/enough) <sub>0.4.5</sub> · [how-far](https://github.com/imazen/how-far) <sub>0.1.0</sub> · [whereat](https://github.com/lilith/whereat) <sub>0.1.5</sub> · [zenbench](https://github.com/imazen/zenbench) <sub>0.1.11</sub> · [almost-enough](https://github.com/imazen/enough) <sub>0.4.5</sub> · [enough-tokio](https://github.com/imazen/enough) <sub>0.5.1</sub> · [enough-ffi](https://github.com/imazen/enough) <sub>0.4.1</sub> · [how-far-along](https://github.com/imazen/how-far) <sub>0.1.0</sub> · [how-far-really](https://github.com/imazen/how-far) <sub>0.1.0</sub> |
+| **SIMD & Rust foundations**<br><sub>Safe SIMD, cooperative cancellation, error tracing and benchmarking. Start with **archmage**.</sub> | [archmage](https://github.com/imazen/archmage) <sub>0.9.33</sub> · [magetypes](https://github.com/imazen/archmage) <sub>0.9.33</sub> · [multiversed](https://github.com/imazen/multiversed) <sub>0.3.1</sub> · [winarm-cpufeatures](https://github.com/imazen/winarm-cpufeatures) <sub>0.1.2</sub> · [enough](https://github.com/imazen/enough) <sub>0.4.5</sub> · [how-far](https://github.com/imazen/how-far) <sub>0.1.0</sub> · [whereat](https://github.com/lilith/whereat) <sub>0.1.5</sub> · [zenbench](https://github.com/imazen/zenbench) <sub>0.1.11</sub> · [almost-enough](https://github.com/imazen/enough) <sub>0.4.5</sub> · [enough-tokio](https://github.com/imazen/enough) <sub>0.5.1</sub> · [enough-ffi](https://github.com/imazen/enough) <sub>0.4.1</sub> · [how-far-along](https://github.com/imazen/how-far) <sub>0.1.0</sub> · [how-far-really](https://github.com/imazen/how-far) <sub>0.1.0</sub> |
 
 ### Also
 
@@ -127,10 +127,10 @@ Version numbers are the latest on crates.io; "unreleased" crates have source but
 - Most crates are below 1.0 and their APIs still change between minor versions. Pin versions.
 - Unreleased crates are listed so you can see where the work is going; do not build products on them yet.
 - IMI, our own format, is not frozen; files written today may not decode with a later version.
-- Figures here are snapshots: the inventory from 2026-11-11, registry facts from 2026-11-16.
+- Figures here are snapshots: the inventory from 2026-11-11, registry facts from 2026-11-23.
 
 ## About this repository
 
 `python3 tools/build.py --refresh` regenerates README.md and llms.txt from the public inventory behind the research dashboard (https://stats.lilith.now/data.json), crates.io and GitHub, plus the hand-written [catalog.toml](catalog.toml). Standard library only. A weekly workflow refreshes both files and fails when crates.io lists a crate we own that the catalog neither lists nor leaves out on purpose. Corrections are welcome as issues or pull requests against catalog.toml.
 
-*Generated from inventory revision 6c0a59f36dff (2026-11-11) and registry facts fetched 2026-11-16.*
+*Generated from inventory revision 6c0a59f36dff (2026-11-11) and registry facts fetched 2026-11-23.*
