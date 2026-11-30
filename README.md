@@ -57,7 +57,7 @@ As far as we know, these were the first of their kind:
 
 Codec and processing crates are mostly dual-licensed, `AGPL-3.0-only OR LicenseRef-Imazen-Commercial`: use them under the AGPL, or buy a commercial license at [imazen.io/pricing](https://www.imazen.io/pricing). Open-source projects, and companies with fewer than 5 employees and under $1M revenue, can get a key for $1. Shared APIs, pixel types, SIMD and utility crates are permissive, and some ports keep their upstream's license. Questions: sales@imazen.io.
 
-Published crates by license, from crates.io on 2026-11-23:
+Published crates by license, from crates.io on 2026-11-30:
 
 | License | Crates |
 |:--|:--|
@@ -127,10 +127,10 @@ Version numbers are the latest on crates.io; "unreleased" crates have source but
 - Most crates are below 1.0 and their APIs still change between minor versions. Pin versions.
 - Unreleased crates are listed so you can see where the work is going; do not build products on them yet.
 - IMI, our own format, is not frozen; files written today may not decode with a later version.
-- Figures here are snapshots: the inventory from 2026-11-11, registry facts from 2026-11-23.
+- Figures here are snapshots: the inventory from 2026-11-11, registry facts from 2026-11-30.
 
 ## About this repository
 
 `python3 tools/build.py --refresh` regenerates README.md and llms.txt from the public inventory behind the research dashboard (https://stats.lilith.now/data.json), crates.io and GitHub, plus the hand-written [catalog.toml](catalog.toml). Standard library only. A weekly workflow refreshes both files and fails when crates.io lists a crate we own that the catalog neither lists nor leaves out on purpose. Corrections are welcome as issues or pull requests against catalog.toml.
 
-*Generated from inventory revision 6c0a59f36dff (2026-11-11) and registry facts fetched 2026-11-23.*
+*Generated from inventory revision 6c0a59f36dff (2026-11-11) and registry facts fetched 2026-11-30.*
