@@ -47,7 +47,7 @@ The AVIF container, three AV1 encoders and a decoder. Start with zenavif.
 - [zenravif](https://raw.githubusercontent.com/imazen/cavif-rs/main/ravif/README.md): Pure Rust AVIF encoder wrapping zenrav1e with still image, animation, HDR, and metadata support. crates.io 0.1.3; license AGPL-3.0-only OR LicenseRef-Imazen-Commercial; docs https://docs.rs/zenravif; source https://github.com/imazen/cavif-rs
 - [zenrav1e](https://raw.githubusercontent.com/imazen/zenrav1e/master/README.md): AV1 encoder optimized for still and animated AVIF images (Imazen fork of rav1e). crates.io 0.1.4; license AGPL-3.0-only OR LicenseRef-Imazen-Commercial; docs https://docs.rs/zenrav1e; source https://github.com/imazen/zenrav1e
 - [rav1d-safe](https://raw.githubusercontent.com/imazen/rav1d-safe/main/README.md): Safe SIMD fork of rav1d - Rust AV1 decoder with archmage intrinsics. crates.io 0.6.0; license AGPL-3.0-only OR LicenseRef-Imazen-Commercial; docs https://docs.rs/rav1d-safe; source https://github.com/imazen/rav1d-safe
-- [zenav1-svt](https://raw.githubusercontent.com/imazen/zenav1-svt/main/README.md): Safe Rust AV1 encoder — algorithm-for-algorithm port of SVT-AV1. unreleased (source on GitHub); license AGPL-3.0-only OR LicenseRef-Imazen-Commercial; source https://github.com/imazen/zenav1-svt
+- [zenav1-svt](https://raw.githubusercontent.com/imazen/zenav1-svt/main/rust/svtav1/README.md): Safe Rust AV1 encoder — algorithm-for-algorithm port of SVT-AV1. unreleased (source on GitHub); license AGPL-3.0-only OR LicenseRef-Imazen-Commercial; source https://github.com/imazen/zenav1-svt
 - [zenav1-aom](https://raw.githubusercontent.com/imazen/zenav1-aom/main/crates/zenav1-aom/README.md): Pure-Rust, bit-exact libaom v3.14.1 AV1 codec — thin facade re-exporting the DSP kernels plus the (feature-gated) decoder and encoder as one dependency. unreleased (source on GitHub); license AGPL-3.0-only OR LicenseRef-Imazen-Commercial; source https://github.com/imazen/zenav1-aom
 
 ## JPEG XL
@@ -125,18 +125,18 @@ Resize, filter, blend, quantize, crop and enhance. Start with zenresize.
 
 Pixel formats, transfer functions and color conversion. Start with zenpixels.
 
-- [zenpixels](https://raw.githubusercontent.com/imazen/zenpixels/main/README.md): Pixel format interchange types for zen* codecs. crates.io 0.2.16; license Apache-2.0 OR MIT; docs https://docs.rs/zenpixels; source https://github.com/imazen/zenpixels
-- [zenpixels-convert](https://raw.githubusercontent.com/imazen/zenpixels/main/zenpixels-convert/README.md): Transfer-function-aware pixel conversion, gamut mapping, and codec format negotiation for zenpixels. crates.io 0.2.16; license Apache-2.0 OR MIT; docs https://docs.rs/zenpixels-convert; source https://github.com/imazen/zenpixels
-- [linear-srgb](https://raw.githubusercontent.com/imazen/linear-srgb/main/README.md): Fast linear↔sRGB color space conversion with FMA acceleration and LUT support. crates.io 0.6.12; license MIT OR Apache-2.0; docs https://docs.rs/linear-srgb; source https://github.com/imazen/linear-srgb
-- [garb](https://raw.githubusercontent.com/imazen/garb/main/README.md): Dress your pixels for the occasion — SIMD-optimized pixel format conversions. crates.io 0.2.8; license MIT OR Apache-2.0; docs https://docs.rs/garb; source https://github.com/imazen/garb
+- [zenpixels](https://raw.githubusercontent.com/imazen/zenpixels/main/README.md): Pixel format interchange types for zen* codecs. crates.io 0.5.0; license Apache-2.0 OR MIT; docs https://docs.rs/zenpixels; source https://github.com/imazen/zenpixels
+- [zenpixels-convert](https://raw.githubusercontent.com/imazen/zenpixels/main/zenpixels-convert/README.md): Transfer-function-aware pixel conversion, gamut mapping, and codec format negotiation for zenpixels. crates.io 0.5.0; license Apache-2.0 OR MIT; docs https://docs.rs/zenpixels-convert; source https://github.com/imazen/zenpixels
+- [linear-srgb](https://raw.githubusercontent.com/imazen/linear-srgb/main/README.md): Fast linear↔sRGB color space conversion with FMA acceleration and LUT support. crates.io 0.6.14; license MIT OR Apache-2.0; docs https://docs.rs/linear-srgb; source https://github.com/imazen/linear-srgb
+- [garb](https://raw.githubusercontent.com/imazen/garb/main/README.md): Dress your pixels for the occasion — SIMD-optimized pixel format conversions. crates.io 0.3.0; license MIT OR Apache-2.0; docs https://docs.rs/garb; source https://github.com/imazen/garb
 
 ## Compression
 
 DEFLATE, Zopfli, Zstandard and xxHash. Start with zenflate.
 
-- [zenflate](https://raw.githubusercontent.com/imazen/zenflate/main/README.md): Pure Rust DEFLATE/zlib/gzip compression and decompression. crates.io 0.4.1; license AGPL-3.0-only OR LicenseRef-Imazen-Commercial; docs https://docs.rs/zenflate; source https://github.com/imazen/zenflate
+- [zenflate](https://raw.githubusercontent.com/imazen/zenflate/main/README.md): Pure Rust DEFLATE/zlib/gzip compression and decompression. crates.io 0.5.0; license MIT OR Apache-2.0; docs https://docs.rs/zenflate; source https://github.com/imazen/zenflate
 - [zenzop](https://raw.githubusercontent.com/imazen/zenzop/main/README.md): A faster fork of the Zopfli DEFLATE compressor with optional ECT-derived optimizations. crates.io 0.4.2; license Apache-2.0; docs https://docs.rs/zenzop; source https://github.com/imazen/zenzop
-- [zenzstd](https://raw.githubusercontent.com/imazen/zenzstd/main/README.md): Pure Rust Zstandard (zstd) compression and decompression — forbid(unsafe_code), no_std+alloc. unreleased (source on GitHub); license MIT; source https://github.com/imazen/zenzstd
+- [zenzstd](https://raw.githubusercontent.com/imazen/zenzstd/main/README.md): Pure Rust Zstandard (zstd) compression and decompression — forbid(unsafe_code), no_std+alloc. crates.io 0.1.1; license MIT; docs https://docs.rs/zenzstd; source https://github.com/imazen/zenzstd
 - [zenhash](https://raw.githubusercontent.com/imazen/zenhash/main/README.md): Safe Rust hashing: XXH3, MurmurHash3, rapidhash v3, FNV and a pinned nonportable FxHasher. unreleased (source on GitHub); license MIT OR Apache-2.0; source https://github.com/imazen/zenhash
 
 ## Quality metrics
@@ -174,7 +174,7 @@ Safe SIMD, cooperative cancellation, error tracing and benchmarking. Start with 
 - [enough](https://raw.githubusercontent.com/imazen/enough/main/crates/enough/README.md): Minimal cooperative cancellation trait for long-running operations. crates.io 0.4.5; license MIT OR Apache-2.0; docs https://docs.rs/enough; source https://github.com/imazen/enough
 - [how-far](https://raw.githubusercontent.com/imazen/how-far/main/crates/how-far/README.md): Cancellation, progress, and weighted phases through one interface for library authors. crates.io 0.1.0; license MIT OR Apache-2.0; docs https://docs.rs/how-far; source https://github.com/imazen/how-far
 - [whereat](https://raw.githubusercontent.com/lilith/whereat/main/README.md): Lightweight error location tracking with small sizeof and no_std support. crates.io 0.1.5; license MIT OR Apache-2.0; docs https://docs.rs/whereat; source https://github.com/lilith/whereat
-- [zenbench](https://raw.githubusercontent.com/imazen/zenbench/main/README.md): Interleaved microbenchmarking with paired statistics, CI regression testing, and hardware-adaptive measurement. crates.io 0.1.11; license MIT OR Apache-2.0; docs https://docs.rs/zenbench; source https://github.com/imazen/zenbench
+- [zenbench](https://raw.githubusercontent.com/imazen/zenbench/main/README.md): Interleaved microbenchmarking with paired statistics, CI regression testing, and hardware-adaptive measurement. crates.io 0.1.12; license MIT OR Apache-2.0; docs https://docs.rs/zenbench; source https://github.com/imazen/zenbench
 - [almost-enough](https://raw.githubusercontent.com/imazen/enough/main/README.md): Batteries-included ergonomic extensions for the `enough` cooperative cancellation crate. crates.io 0.4.5; license MIT OR Apache-2.0; docs https://docs.rs/almost-enough; source https://github.com/imazen/enough
 - [enough-tokio](https://raw.githubusercontent.com/imazen/enough/main/README.md): Tokio integration for the enough cooperative cancellation trait. crates.io 0.5.1; license MIT OR Apache-2.0; docs https://docs.rs/enough-tokio; source https://github.com/imazen/enough
 - [enough-ffi](https://raw.githubusercontent.com/imazen/enough/main/README.md): C FFI helpers for the enough cooperative cancellation trait. crates.io 0.4.1; license MIT OR Apache-2.0; docs https://docs.rs/enough-ffi; source https://github.com/imazen/enough
@@ -204,7 +204,7 @@ Safe SIMD, cooperative cancellation, error tracing and benchmarking. Start with 
 - [cargo-superwork](https://github.com/imazen/cargo-superwork): Multi-repo Rust workspace manager — CI prep, dependency graphs, coordinated releases. unreleased (source on GitHub); license MIT; source https://github.com/imazen/cargo-superwork (Developer tools)
 - [zenutils](https://raw.githubusercontent.com/imazen/zenutils/main/README.md): Public-API snapshot test helper: workspace-wide committed API-surface docs with taxonomy summaries and feature-delta sections. release zenutils-apidoc-v0.1.1 (2026-06-11); license Apache-2.0; source https://github.com/imazen/zenutils (Developer tools)
 - [efficient-ui](https://github.com/imazen/efficient-ui): Zero-dependency UI components: image-compare web component, bench-chart SVG crate. source on GitHub; license not declared; source https://github.com/imazen/efficient-ui (Developer tools)
-- [astro-broken-link-checker](https://raw.githubusercontent.com/imazen/astro-broken-link-checker/main/README.md): . release v1.1.0 (2026-04-07); license Apache-2.0; source https://github.com/imazen/astro-broken-link-checker (Other tools)
+- [astro-broken-link-checker](https://raw.githubusercontent.com/imazen/astro-broken-link-checker/main/README.md): . release v1.1.1 (2026-12-07); license Apache-2.0; source https://github.com/imazen/astro-broken-link-checker (Other tools)
 - [folioxml](https://raw.githubusercontent.com/imazen/folioxml/master/readme.md): Folio Flat File to XML/HTML/Lucene conversion framework. source on GitHub; license Apache-2.0; source https://github.com/imazen/folioxml (Other tools)
 - [interleaved-site](https://github.com/imazen/interleaved-site): Interleaved.org — landing page built with Interleaved's own Handlebars renderer. source on GitHub; license not declared; source https://github.com/imazen/interleaved-site (Other tools)
 - [imageci](https://raw.githubusercontent.com/imazen/imageci/master/README.md): Collaborative test suite & CI system focused for apps that produce images and text. Expects dockerized apps. source on GitHub; license AGPL-3.0; source https://github.com/imazen/imageci (Earlier work)
@@ -218,4 +218,4 @@ Safe SIMD, cooperative cancellation, error tracing and benchmarking. Start with 
 - [suspension](https://raw.githubusercontent.com/imazen/suspension/master/README.md): Enables cross-format merging through token suspension. source on GitHub; license MIT; source https://github.com/imazen/suspension (Earlier work)
 - [load_image](https://raw.githubusercontent.com/lilith/load_image/rgb-prelude-export/README.md): Load PNG or JPEG with color profile support. unreleased (source on GitHub); license BSD-3-Clause; source https://github.com/lilith/load_image (Earlier work)
 
-Generated 2026-11-11 (inventory) and 2026-11-30 (registries) by https://github.com/imazen/imazen.
+Generated 2026-11-11 (inventory) and 2026-12-07 (registries) by https://github.com/imazen/imazen.
