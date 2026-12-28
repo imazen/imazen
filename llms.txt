@@ -13,12 +13,12 @@ How to use this file:
 
 ## Products
 
-- [Imageflow Server](https://raw.githubusercontent.com/imazen/imageflow-server/main/README.md): An image server for .NET: resize, crop, convert and optimize images on the fly from URL commands, with caching and request signing. Runs as a microservice, serverless, or inside an ASP.NET app. Use it when you want images processed on request, close to your existing .NET stack. License: AGPL-3.0 or commercial; latest release v0.9.0 (2025-07-04). Source: https://github.com/imazen/imageflow-server
+- [Imageflow Server](https://raw.githubusercontent.com/imazen/imageflow-server/main/README.md): An image server for .NET: resize, crop, convert and optimize images on the fly from URL commands, with caching and request signing. Runs as a microservice, serverless, or inside an ASP.NET app. Use it when you want images processed on request, close to your existing .NET stack. License: AGPL-3.0 or commercial; latest release v0.9.1 (2026-12-23). Source: https://github.com/imazen/imageflow-server
 - [Imageflow](https://raw.githubusercontent.com/imazen/imageflow/main/README.md): The image processing engine (Rust, with a C API) behind Imageflow Server, plus imageflow_tool for the command line. Use it when you process images ahead of time, in batch jobs, or from another language through the bindings. License: AGPL-3.0 or commercial; latest release v2.3.1-rc01 (2026-03-31). Source: https://github.com/imazen/imageflow
 - [Imageflow for .NET](https://raw.githubusercontent.com/imazen/imageflow-dotnet/main/README.md): The official .NET API for Imageflow, the Rust image processing and optimization engine for web servers. License: AGPL-3.0 or commercial. Source: https://github.com/imazen/imageflow-dotnet
 - [Imageflow for Node](https://raw.githubusercontent.com/imazen/imageflow-node/main/README.md): An Image manipulation Library for Nodejs. Based on https://github.com/imazen/imageflow. License: AGPL-3.0 or commercial. Source: https://github.com/imazen/imageflow-node
 - [Imageflow for Go](https://raw.githubusercontent.com/imazen/imageflow-go/main/README.md): Go bindings for Imageflow -> https://github.com/imazen/imageflow. License: AGPL-3.0 or commercial. Source: https://github.com/imazen/imageflow-go
-- [ImageResizer](https://raw.githubusercontent.com/imazen/resizer/develop/README.md): The long-running .NET image server and library that many ASP.NET sites still depend on. Use it when you maintain an existing ImageResizer deployment. License: Apache-2.0 for most plugins; the rest AGPL-3.0 or commercial (see the repository's LICENSE.md); latest release v5.1.0-rc01 (2025-06-26). Source: https://github.com/imazen/resizer
+- [ImageResizer](https://raw.githubusercontent.com/imazen/resizer/develop/README.md): The long-running .NET image server and library that many ASP.NET sites still depend on. Use it when you maintain an existing ImageResizer deployment. License: Apache-2.0 for most plugins; the rest AGPL-3.0 or commercial (see the repository's LICENSE.md); latest release v4.2.9 (2026-12-22). Source: https://github.com/imazen/resizer
 
 ## JPEG
 
@@ -32,7 +32,7 @@ Encoders, decoder and YUV conversion, in safe Rust. Start with zenjpeg.
 
 Lossy and lossless WebP, plus libwebp bindings. Start with zenwebp.
 
-- [zenwebp](https://raw.githubusercontent.com/imazen/zenwebp/main/README.md): High-performance WebP encoding and decoding in pure Rust. crates.io 0.5.2; license (AGPL-3.0-only OR LicenseRef-Imazen-Commercial) AND (MIT OR Apache-2.0); docs https://docs.rs/zenwebp; source https://github.com/imazen/zenwebp
+- [zenwebp](https://raw.githubusercontent.com/imazen/zenwebp/main/README.md): High-performance WebP encoding and decoding in pure Rust. crates.io 0.6.0; license (AGPL-3.0-only OR LicenseRef-Imazen-Commercial) AND (MIT OR Apache-2.0); docs https://docs.rs/zenwebp; source https://github.com/imazen/zenwebp
 - [webpx](https://raw.githubusercontent.com/imazen/webpx/main/README.md): WebP encode/decode via libwebp (FFI). New projects: use zenwebp, the pure-Rust WebP codec with the same zencodec API. crates.io 0.5.1; license MIT OR Apache-2.0; docs https://docs.rs/webpx; source https://github.com/imazen/webpx
 - [libwebp-net](https://raw.githubusercontent.com/imazen/libwebp-net/main/README.md): A .NET wrapper for libwebp (and binaries thereof). release v11.0.0 (2026-02-27); license MIT; source https://github.com/imazen/libwebp-net
 
@@ -50,9 +50,9 @@ The AVIF container, three AV1 encoders and a decoder. Start with zenavif.
 
 Encoder, decoder, GPU kernels and an inspector. Start with jxl-encoder.
 
-- [zenjxl](https://raw.githubusercontent.com/imazen/zenjxl/main/README.md): JPEG XL encoding and decoding with zencodec trait integration. crates.io 0.2.1; license AGPL-3.0-only OR LicenseRef-Imazen-Commercial; docs https://docs.rs/zenjxl; source https://github.com/imazen/zenjxl
-- [zenjxl-decoder](https://raw.githubusercontent.com/imazen/zenjxl-decoder/main/README.md): High performance Rust implementation of a JPEG XL decoder. crates.io 0.4.0; license BSD-3-Clause; docs https://docs.rs/zenjxl-decoder; source https://github.com/imazen/zenjxl-decoder
-- [jxl-encoder](https://raw.githubusercontent.com/imazen/jxl-encoder/main/jxl-encoder/README.md): JPEG XL encoder in pure Rust. crates.io 0.4.0; license AGPL-3.0-only OR LicenseRef-Imazen-Commercial; docs https://docs.rs/jxl-encoder; source https://github.com/imazen/jxl-encoder
+- [zenjxl](https://raw.githubusercontent.com/imazen/zenjxl/main/README.md): JPEG XL encoding and decoding with zencodec trait integration. crates.io 0.3.0; license AGPL-3.0-only OR LicenseRef-Imazen-Commercial; docs https://docs.rs/zenjxl; source https://github.com/imazen/zenjxl
+- [zenjxl-decoder](https://raw.githubusercontent.com/imazen/zenjxl-decoder/main/README.md): High performance Rust implementation of a JPEG XL decoder. crates.io 0.4.1; license BSD-3-Clause; docs https://docs.rs/zenjxl-decoder; source https://github.com/imazen/zenjxl-decoder
+- [jxl-encoder](https://raw.githubusercontent.com/imazen/jxl-encoder/main/jxl-encoder/README.md): JPEG XL encoder in pure Rust. crates.io 0.4.1; license AGPL-3.0-only OR LicenseRef-Imazen-Commercial; docs https://docs.rs/jxl-encoder; source https://github.com/imazen/jxl-encoder
 - [jxl-gpu](https://raw.githubusercontent.com/imazen/jxl-gpu/main/README.md): Multi-vendor GPU kernels for JPEG XL encoding via CubeCL (CUDA/WGPU/HIP/CPU). Mirrors jxl-encoder-simd 1:1 with sub-ulp parity targets. source on GitHub; license AGPL-3.0; source https://github.com/imazen/jxl-gpu
 - [jxl-inspect](https://raw.githubusercontent.com/imazen/jxl-inspect/main/README.md): JXL bitstream inspection and analysis tool for JPEG XL debugging. unreleased (source on GitHub); license MIT OR Apache-2.0; source https://github.com/imazen/jxl-inspect
 - [jxl-encoder-cli](https://raw.githubusercontent.com/imazen/jxl-encoder/main/README.md): Command-line JPEG XL encoder. crates.io 0.2.0; license AGPL-3.0-only OR LicenseRef-Imazen-Commercial; docs https://docs.rs/jxl-encoder-cli; source https://github.com/imazen/jxl-encoder
@@ -62,7 +62,7 @@ Encoder, decoder, GPU kernels and an inspector. Start with jxl-encoder.
 PNG and animated GIF. Start with zenpng.
 
 - [zenpng](https://raw.githubusercontent.com/imazen/zenpng/main/README.md): PNG encoding and decoding with zencodec trait integration. crates.io 0.2.1; license AGPL-3.0-only OR LicenseRef-Imazen-Commercial; docs https://docs.rs/zenpng; source https://github.com/imazen/zenpng
-- [zengif](https://raw.githubusercontent.com/imazen/zengif/main/README.md): Server-side GIF codec with zero-trust design, memory bounds, streaming, and full animation transparency support. crates.io 0.9.1; license MIT OR Apache-2.0; docs https://docs.rs/zengif; source https://github.com/imazen/zengif
+- [zengif](https://raw.githubusercontent.com/imazen/zengif/main/README.md): Server-side GIF codec with zero-trust design, memory bounds, streaming, and full animation transparency support. crates.io 0.9.2; license MIT OR Apache-2.0; docs https://docs.rs/zengif; source https://github.com/imazen/zengif
 
 ## HDR & gain maps
 
@@ -131,9 +131,9 @@ DEFLATE, Zopfli, Zstandard and xxHash. Start with zenflate.
 
 - [zenflate](https://raw.githubusercontent.com/imazen/zenflate/main/README.md): Pure Rust DEFLATE/zlib/gzip compression and decompression. crates.io 0.6.1; license MIT OR Apache-2.0; docs https://docs.rs/zenflate; source https://github.com/imazen/zenflate
 - [zenzop](https://raw.githubusercontent.com/imazen/zenzop/main/README.md): A faster fork of the Zopfli DEFLATE compressor with optional ECT-derived optimizations. crates.io 0.4.3; license Apache-2.0; docs https://docs.rs/zenzop; source https://github.com/imazen/zenzop
-- [zenzstd](https://raw.githubusercontent.com/imazen/zenzstd/main/README.md): A fast, portable, full-featured 100% safe Rust Zstandard (RFC 8878) compressor and decompressor — very close to, and sometimes better than, C libzstd in speed and ratio. crates.io 0.2.4; license MIT; docs https://docs.rs/zenzstd; source https://github.com/imazen/zenzstd
+- [zenzstd](https://raw.githubusercontent.com/imazen/zenzstd/main/README.md): A fast, portable, full-featured 100% safe Rust Zstandard (RFC 8878) compressor and decompressor — very close to, and sometimes better than, C libzstd in speed and ratio. crates.io 0.2.5; license MIT; docs https://docs.rs/zenzstd; source https://github.com/imazen/zenzstd
 - [zenhash](https://raw.githubusercontent.com/imazen/zenhash/main/README.md): Safe Rust hashing: XXH3, MurmurHash3, rapidhash v3, FNV and a pinned nonportable FxHasher. crates.io 0.1.0; license MIT OR Apache-2.0; docs https://docs.rs/zenhash; source https://github.com/imazen/zenhash
-- [misa77](https://raw.githubusercontent.com/imazen/misa77/main/README.md): Pure Rust lossless misa77 decompression and compression (Light, Heavy, and Entropy formats). crates.io 0.2.0; license MIT OR Apache-2.0; docs https://docs.rs/misa77; source https://github.com/imazen/misa77
+- [misa77](https://raw.githubusercontent.com/imazen/misa77/main/README.md): Pure Rust lossless misa77 decompression and compression (Light, Heavy, and Entropy formats). crates.io 0.3.0; license MIT OR Apache-2.0; docs https://docs.rs/misa77; source https://github.com/imazen/misa77
 
 ## Quality metrics
 
@@ -148,7 +148,7 @@ Perceptual quality metrics, used to tune the codecs. Start with zensim.
 - [evif](https://raw.githubusercontent.com/imazen/evif/main/README.md): EVIF, the evil image format: a self-reporting container for image-quality-metric stress tests. unreleased (source on GitHub); license MIT OR Apache-2.0; source https://github.com/imazen/evif
 - [zenpsy](https://raw.githubusercontent.com/imazen/zenpsy/main/README.md): Perceptual image quality traits, conformance testkit, resource-planned runner, CLI, and Python bindings over zenpixels. source on GitHub; license Apache-2.0; source https://github.com/imazen/zenpsy
 - [butteraugli-cli](https://raw.githubusercontent.com/imazen/butteraugli/main/README.md): Command-line tool for butteraugli perceptual image quality comparison. crates.io 0.10.0; license BSD-3-Clause; docs https://docs.rs/butteraugli-cli; source https://github.com/imazen/butteraugli
-- [zensim-regress](https://raw.githubusercontent.com/imazen/zensim/main/README.md): Visual regression testing persistence and workflow for zensim. crates.io 0.3.1; license MIT OR Apache-2.0; docs https://docs.rs/zensim-regress; source https://github.com/imazen/zensim
+- [zensim-regress](https://raw.githubusercontent.com/imazen/zensim/main/README.md): Visual regression testing persistence and workflow for zensim. crates.io 0.3.2; license MIT OR Apache-2.0; docs https://docs.rs/zensim-regress; source https://github.com/imazen/zensim
 - [codec-eval](https://raw.githubusercontent.com/imazen/codec-eval/main/README.md): Image codec comparison and evaluation library. crates.io 0.3.3; license MIT OR Apache-2.0; docs https://docs.rs/codec-eval; source https://github.com/imazen/codec-eval
 
 ## Codec pickers
@@ -204,6 +204,7 @@ Safe SIMD, cooperative cancellation, error tracing and benchmarking. Start with 
 - [astro-broken-link-checker](https://raw.githubusercontent.com/imazen/astro-broken-link-checker/main/README.md): . release v2.0.0+release (2026-12-07); license Apache-2.0; source https://github.com/imazen/astro-broken-link-checker (Other tools)
 - [folioxml](https://raw.githubusercontent.com/imazen/folioxml/master/readme.md): Folio Flat File to XML/HTML/Lucene conversion framework. source on GitHub; license Apache-2.0; source https://github.com/imazen/folioxml (Other tools)
 - [interleaved-site](https://github.com/imazen/interleaved-site): Interleaved.org — landing page built with Interleaved's own Handlebars renderer. source on GitHub; license not declared; source https://github.com/imazen/interleaved-site (Other tools)
+- [lcms](https://raw.githubusercontent.com/imazen/lcms/main/README.md): Color management in safe Rust: ICC profiles and pixel transforms, a bit-exact port of Little CMS 2.20. crates.io 0.1.2; license MIT OR Apache-2.0; docs https://docs.rs/lcms; source https://github.com/imazen/lcms (Other tools)
 - [imageci](https://raw.githubusercontent.com/imazen/imageci/master/README.md): Collaborative test suite & CI system focused for apps that produce images and text. Expects dockerized apps. source on GitHub; license AGPL-3.0; source https://github.com/imazen/imageci (Earlier work)
 - [imageflow-web](https://raw.githubusercontent.com/imazen/imageflow-web/gh-pages/README.md): Jekyll site for imageflow.io. source on GitHub; license custom (see the repository); source https://github.com/imazen/imageflow-web (Earlier work)
 - [srcset-checker](https://raw.githubusercontent.com/imazen/srcset-checker/main/README.md): Tests webpages and sites with different viewport sizes to reverse-engineer reflow and breakpoints and suggest precise srcset/picture markup. source on GitHub; license Apache-2.0; source https://github.com/imazen/srcset-checker (Earlier work)
@@ -215,4 +216,4 @@ Safe SIMD, cooperative cancellation, error tracing and benchmarking. Start with 
 - [suspension](https://raw.githubusercontent.com/imazen/suspension/master/README.md): Enables cross-format merging through token suspension. source on GitHub; license MIT; source https://github.com/imazen/suspension (Earlier work)
 - [load_image](https://raw.githubusercontent.com/lilith/load_image/rgb-prelude-export/README.md): Load PNG or JPEG with color profile support. unreleased (source on GitHub); license BSD-3-Clause; source https://github.com/lilith/load_image (Earlier work)
 
-Generated 2026-12-17 (inventory) and 2026-12-21 (registries) by https://github.com/imazen/imazen.
+Generated 2026-12-27 (inventory) and 2026-12-28 (registries) by https://github.com/imazen/imazen.
